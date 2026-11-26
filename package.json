@@ -13,6 +13,9 @@
 	"author": "",
 	"type": "module",
 	"license": "ISC",
+	"engines": {
+		"node": "22.x"
+	},
 	"dependencies": {
 		"bcryptjs": "^2.4.3",
 		"cloudinary": "^2.1.0",
